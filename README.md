@@ -43,6 +43,28 @@ Run it locally:
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+## How it works
+
+The picture is painted once, from the day's verified stories: the lead image
+and the four smaller panels are laid out as a broadsheet front page, then
+exported as a single 1024×1024 PNG. Nothing in the picture is generated at
+run time — `main.ts` only copies the finished file and checks it against the
+gate limits, so the output is the same on every machine.
+
+This variant leads with the doubt, not the claim: the fifth IRGC mine claim
+names no vessel, and Washington calls the claims false. That scepticism is
+the story — the page pairs the claim with the denial and lets the reader
+weigh them, while Kim's trip home, the Indian vote, the Epstein bill and
+the Kyiv strikes fill the rest of the page.
+
+## Sources
+
+Each story was checked against at least one wire or liveblog on the morning
+of 4 December 2026 (VN): the fifth claim and the US denial against Al
+Jazeera's liveblog; the routes staying clear against CENTCOM; the Ukraine
+toll against Reuters; the refinery strikes against Euromaidan; the Epstein
+bill's ten-day clock against CNN. Brent is the morning quote, about $92.94.
+
 ## License
 
 MIT — see `LICENSE`.
